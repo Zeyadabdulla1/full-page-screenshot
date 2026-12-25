@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Full Page Screenshot",
+  "version": "2.0.0",
+  "description": "Capture a selected area, the visible screen or the full page, including pages that scroll inside an inner panel.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "debugger",
+    "contextMenus"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Take a screenshot",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Take a screenshot"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
